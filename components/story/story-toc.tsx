@@ -26,26 +26,24 @@ export function StoryToc({ entries }: { entries: TocEntry[] }) {
   }, [entries]);
 
   return (
-    <nav aria - label= "Contents" className = "lg:sticky lg:top-28 lg:self-start" >
-      <ol className="list-inside list-decimal space-y-2 text-sm marker:font-[family-name:var(--font-geist-mono)] marker:text-muted-foreground" >
-        {
-          entries.map((e) => (
-            <li key={e.id} >
-              <a
-                href={`#${e.id}`}
-                aria - current={active === e.id ? "location" : undefined}
-              className = {
+    <nav aria-label="Contents" className="lg:sticky lg:top-28 lg:self-start">
+      <ol className="list-inside list-decimal space-y-2 text-sm marker:font-[family-name:var(--font-geist-mono)] marker:text-muted-foreground">
+        {entries.map((e) => (
+          <li key={e.id}>
+            <a
+              href={`#${e.id}`}
+              aria-current={active === e.id ? "location" : undefined}
+              className={
                 active === e.id
                   ? "font-medium text-foreground"
                   : "text-muted-foreground hover:text-foreground"
               }
             >
-              <span className="font-[family-name:var(--font-geist-mono)] text-xs" > {e.tag} </span> {e.title}
+              <span className="font-[family-name:var(--font-geist-mono)] text-xs">{e.tag}</span> {e.title}
             </a>
-    </li>
-        ))
-}
-</ol >
-  </nav >
+          </li>
+        ))}
+      </ol>
+    </nav>
   );
 }

@@ -41,64 +41,60 @@ export function TryIt() {
   }
 
   return (
-    <div className= "my-6 overflow-hidden rounded-md border border-border font-[family-name:var(--font-geist-mono)] text-sm" >
-    <div className="flex flex-wrap items-center gap-2 border-b border-border bg-muted px-3 py-2" >
-    {
-      CHIPS.map((c) => (
+    <div className="my-6 overflow-hidden rounded-md border border-border font-[family-name:var(--font-geist-mono)] text-sm">
+      <div className="flex flex-wrap items-center gap-2 border-b border-border bg-muted px-3 py-2">
+        {CHIPS.map((c) => (
+          <button
+            key={c}
+            type="button"
+            onClick={() => run(c)}
+            className="rounded border border-border bg-background px-2 py-0.5 text-xs hover:border-foreground/50 focus-visible:outline-2 focus-visible:outline-ring"
+          >
+            {c}
+          </button>
+        ))}
         <button
-            key= { c }
-            type = "button"
-            onClick = {() => run(c)}
-  className = "rounded border border-border bg-background px-2 py-0.5 text-xs hover:border-foreground/50 focus-visible:outline-2 focus-visible:outline-ring"
-    >
-    { c }
-    </button>
-        ))
-}
-<button
           type="button"
-onClick = {() => run("clear")}
-className = "ml-auto text-xs text-muted-foreground hover:text-foreground focus-visible:outline-2 focus-visible:outline-ring"
-  >
-  clear
-  </button>
-  </div>
-  < div
-ref = { logRef }
-role = "log"
-aria - live="polite"
-className = "h-56 overflow-y-auto bg-foreground p-3 leading-relaxed text-background"
-  >
-{
-  lines.map((l, i) => (
-    <div key= { i } className = "whitespace-pre-wrap break-words" >
-    { l.kind === "in" ? <span className="opacity-60"> $ </span> : null }
-            { l.text }
+          onClick={() => run("clear")}
+          className="ml-auto text-xs text-muted-foreground hover:text-foreground focus-visible:outline-2 focus-visible:outline-ring"
+        >
+          clear
+        </button>
+      </div>
+      <div
+        ref={logRef}
+        role="log"
+        aria-live="polite"
+        className="h-56 overflow-y-auto bg-foreground p-3 leading-relaxed text-background"
+      >
+        {lines.map((l, i) => (
+          <div key={i} className="whitespace-pre-wrap break-words">
+            {l.kind === "in" ? <span className="opacity-60">$ </span> : null}
+            {l.text}
+          </div>
+        ))}
+      </div>
+      <form
+        onSubmit={(e) => {
+          e.preventDefault();
+          run(value);
+          setValue("");
+        }}
+        className="flex items-center gap-2 border-t border-border bg-foreground px-3 py-2 text-background"
+      >
+        <label htmlFor="try-it-input" className="opacity-60">
+          $
+        </label>
+        <input
+          id="try-it-input"
+          value={value}
+          onChange={(e) => setValue(e.target.value)}
+          autoComplete="off"
+          spellCheck={false}
+          className="w-full bg-transparent outline-none placeholder:opacity-40"
+          placeholder="help"
+        />
+      </form>
     </div>
-  ))
-}
-  </div>
-  < form
-onSubmit = {(e) => {
-  e.preventDefault();
-  run(value);
-  setValue("");
-}}
-className = "flex items-center gap-2 border-t border-border bg-foreground px-3 py-2 text-background"
-  >
-  <label htmlFor="try-it-input" className = "opacity-60" >
-    $
-    </label>
-    < input
-id = "try-it-input"
-value = { value }
-onChange = {(e) => setValue(e.target.value)}
-autoComplete = "off"
-spellCheck = { false}
-className = "w-full bg-transparent outline-none placeholder:opacity-40"
-placeholder = "help"
-  />
-  </form>
-  </div >
   );
 }
