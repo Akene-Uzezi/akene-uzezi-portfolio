@@ -23,7 +23,7 @@ export default function AboutSection() {
 
         <div className="md:col-span-2 space-y-6 text-base md:text-lg leading-relaxed text-muted-foreground font-normal">
           <p>
-            I am a Full-Stack Software Engineer focused on building scalable
+            I am a Software Engineer focused on building scalable
             backend architectures, optimized APIs, and seamless user
             experiences. I bridge the gap between complex server-side logic and
             clean, high-performance client interfaces.

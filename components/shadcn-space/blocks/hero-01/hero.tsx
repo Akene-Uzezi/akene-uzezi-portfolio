@@ -64,7 +64,7 @@ function HeroSection() {
                 transition={{ duration: 1, delay: 0.1, ease: "easeInOut" }}
                 className="text-base md:text-lg font-normal text-muted-foreground leading-relaxed max-w-lg"
               >
-                Full-stack engineer dedicated to building fast, cloud-ready
+                Software engineer dedicated to building fast, cloud-ready
                 architectures and immersive web experiences. Focused on
                 precision, performance, and clean execution from server to
                 screen.

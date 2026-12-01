@@ -11,14 +11,14 @@ export const hero = {
   name: "Akene Uzezi",
   badge: "Available for new opportunities",
   headline: "Thoughtful design meets robust engineering.",
-  text: "Full-stack engineer dedicated to building fast, cloud-ready architectures and immersive web experiences. Focused on precision, performance, and clean execution from server to screen.",
+  text: "Software engineer dedicated to building fast, cloud-ready architectures and immersive web experiences. Focused on precision, performance, and clean execution from server to screen.",
 };
 
 export const about = {
   eyebrow: "01 — About Me",
   heading: "About me",
   paragraphs: [
-    "I am a Full-Stack Software Engineer focused on building scalable backend architectures, optimized APIs, and seamless user experiences. I bridge the gap between complex server-side logic and clean, high-performance client interfaces.",
+    "I am a Software Engineer focused on building scalable backend architectures, optimized APIs, and seamless user experiences. I bridge the gap between complex server-side logic and clean, high-performance client interfaces.",
     "My development approach is deeply rooted in engineering craft: I build with statically typed precision, rely heavily on containerized and cloud-native workflows, and believe that a great system is defined by its resilience, security, and speed.",
     "When I'm not writing code, I'm usually sharpening my technical skills, studying system design, or diving into complex interactive web experiences.",
   ],

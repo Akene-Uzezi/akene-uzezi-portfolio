@@ -24,9 +24,9 @@ const instrumentSerif = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
-  title: "Akene Uzezi | Full-Stack Software Engineer",
+  title: "Akene Uzezi | Software Engineer",
   description:
-    "Full-stack engineer dedicated to building fast, cloud-ready architectures and immersive web experiences. Focused on precision, performance, and clean execution.",
+    "Software engineer dedicated to building fast, cloud-ready architectures and immersive web experiences. Focused on precision, performance, and clean execution.",
   keywords: [
     "Akene Uzezi",
     "Software Engineer",
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Akene Uzezi" }],
   openGraph: {
-    title: "Akene Uzezi | Full-Stack Software Engineer",
+    title: "Akene Uzezi | Software Engineer",
     description:
-      "Full-stack engineer dedicated to building fast, cloud-ready architectures and immersive web experiences.",
+      "Software engineer dedicated to building fast, cloud-ready architectures and immersive web experiences.",
     url: "https://akene-uzezi.vercel.app",
     siteName: "Akene Uzezi Portfolio",
     type: "website",
